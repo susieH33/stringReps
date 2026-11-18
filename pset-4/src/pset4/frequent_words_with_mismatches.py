@@ -48,8 +48,6 @@ def frequentWordsWithMismatches(text: str, k: int, d: int) -> set[str]:
             allMax.append(possiblePatterns[y])
         y = y+1
 
-    return allMax
-
-
+    return set(allMax)
 
 

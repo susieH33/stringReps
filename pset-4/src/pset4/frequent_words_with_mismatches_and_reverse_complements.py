@@ -109,9 +109,8 @@ def frequentWordsWithMismatchesAndReverseComplements(text: str, k: int, d: int) 
     #finalSet = set(normalMax + allMax)
     #print(allMax)
 
-    return allMax
+    return set(allMax)
 
-print(frequentWordsWithMismatchesAndReverseComplements("ACGTTGCATGTCGCATGATGCATGAGAGCT", 4, 1))
     
 
 

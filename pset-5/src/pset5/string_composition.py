@@ -10,4 +10,4 @@ def stringComposition(k: int, text: str) -> list[str]:
     return composition
    
 
-print(stringComposition(5, "CAATCCAAC"))
+

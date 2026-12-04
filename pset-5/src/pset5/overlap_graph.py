@@ -13,7 +13,3 @@ def overlapGraph(patterns: list[str]) -> list[list[str]]:
         i = i+1
     
     return edgeGraph
-
-print(overlapGraph(["ATGCG", "GCATG", "CATGC", "AGGCA", "GGCAT"]))
-
-# this doesnt account for if theres two matches ?? try more test cases later
